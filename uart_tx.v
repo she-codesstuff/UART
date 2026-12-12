@@ -1,4 +1,5 @@
 // UART transmitter: 1 start bit, 8 data bits (LSB first), 1 stop bit
+`timescale 1ns/1ps
 module uart_tx #(parameter CLKS_PER_BIT = 8) (
     input        clk,
     input        rst,       // reset, active high
