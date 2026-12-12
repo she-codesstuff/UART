@@ -18,6 +18,10 @@ changes `data` and pulses `start` during a transfer.
     iverilog -o sim uart_tx.v uart_tx_tb.v
     vvp sim
 
+## Output waveform from the EDA Playground
+<img width="1267" height="487" alt="image" src="https://github.com/user-attachments/assets/614e45d4-905f-40e4-bdda-04195d77db47" />
+
+
 ## Bug-catching demo (planted bug)
 `-DBUG` makes the design send 7 data bits instead of 8.
 
