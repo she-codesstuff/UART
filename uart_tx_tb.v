@@ -1,5 +1,10 @@
 `timescale 1ns/1ns
 module uart_tx_tb;
+  initial begin
+    $dumpfile("dump.vcd");
+    $dumpvars(0, uart_tx_tb);
+end
+  
     reg        clk = 0, rst = 1, start = 0;
     reg  [7:0] data = 0;
     wire       tx, busy;
